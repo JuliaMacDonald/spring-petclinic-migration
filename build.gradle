@@ -11,27 +11,25 @@ repositories {
 dependencies {
     implementation 'jakarta.xml.bind:jakarta.xml.bind-api:2.3.3'
     implementation 'jakarta.inject:jakarta.inject-api:1.0.3'
-    implementation platform('org.springframework.boot:spring-boot-starter-parent:2.1.18.RELEASE')
+    implementation platform('org.springframework.boot:spring-boot-dependencies:2.7.18')
     implementation 'org.springframework.boot:spring-boot-starter-actuator'
     implementation 'org.springframework.boot:spring-boot-starter-cache'
     implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
     implementation 'org.springframework.boot:spring-boot-starter-web'
-    implementation ('org.thymeleaf:thymeleaf-spring4:3.0.15.RELEASE') {
-        force = true
-    }
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
     implementation ('org.springframework.boot:spring-boot-starter-thymeleaf') {
         exclude(group: 'nz.net.ultraq.thymeleaf', module: 'thymeleaf-layout-dialect')
     }
     implementation 'javax.cache:cache-api'
-    implementation 'org.ehcache:ehcache:3.2.2'
+    implementation 'org.ehcache:ehcache'
     implementation 'org.webjars:webjars-locator:0.45'
     implementation 'org.webjars:jquery:2.2.4'
     implementation 'org.webjars:jquery-ui:1.11.4'
     implementation 'org.webjars:bootstrap:3.3.6'
-    runtimeOnly 'org.hsqldb:hsqldb:2.3.5'
-    runtimeOnly 'mysql:mysql-connector-java:5.1.42'
+    runtimeOnly 'org.hsqldb:hsqldb'
+    runtimeOnly 'com.mysql:mysql-connector-j'
     runtimeOnly 'org.springframework.boot:spring-boot-devtools'
-    testImplementation platform('org.springframework.boot:spring-boot-starter-test')
+    testImplementation 'org.junit.vintage:junit-vintage-engine'
     testImplementation 'junit:junit'
     testImplementation 'org.mockito:mockito-core'
     testImplementation 'org.springframework:spring-test'
@@ -45,7 +43,7 @@ dependencies {
 group = 'org.springframework.samples'
 version = '1.5.1'
 description = 'petclinic'
-sourceCompatibility = '11'
+sourceCompatibility = '17'
 
 publishing {
     publications {
